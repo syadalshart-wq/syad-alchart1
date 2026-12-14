@@ -11,7 +11,10 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 WEBHOOK_SECRET = os.getenv("WEBHOOK_SECRET", "change-this-secret")
 
 API = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
-
+print("TOKEN EXISTS:", bool(TELEGRAM_BOT_TOKEN))
+print("TOKEN HAS COLON:", ":" in TELEGRAM_BOT_TOKEN)
+print("TOKEN STARTS WITH BOT:", TELEGRAM_BOT_TOKEN.startswith("bot"))
+print("TOKEN HAS SPACES:", TELEGRAM_BOT_TOKEN != TELEGRAM_BOT_TOKEN.strip())
 
 def send_telegram(message, chat_id=None):
     if not TELEGRAM_BOT_TOKEN:

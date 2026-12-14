@@ -139,7 +139,7 @@ if TELEGRAM_BOT_TOKEN:
         target=telegram_listener,
         daemon=True
     ).start()
-
+print("صياد الشارت: Telegram listener started", flush=True)
 
 if __name__ == "__main__":
     app.run(
